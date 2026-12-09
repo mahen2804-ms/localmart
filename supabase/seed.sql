@@ -1,0 +1,1 @@
+-- Catalog seed data lives in the initial schema migration for a single local reset.
